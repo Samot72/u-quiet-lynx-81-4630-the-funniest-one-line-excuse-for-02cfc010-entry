@@ -15,6 +15,7 @@ TEXT = (
 
 
 def main() -> None:
+    # One line, one file: the whole entry is the excuse above.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT + "\n")

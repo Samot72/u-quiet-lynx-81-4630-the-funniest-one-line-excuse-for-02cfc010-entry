@@ -6,7 +6,10 @@
 
 Entry for the make.fun competition **The Funniest One-Line Excuse for Being Late**.
 
-The excuse blames neither traffic nor technology, but a stranger's very committed parrot lesson. The repeated “we're almost there” is the joke's engine: reassuring, useless, and somehow said at exactly every red light.
+The excuse blames neither traffic nor technology, but a stranger's very
+committed parrot lesson. The repeated "we're almost there" is the joke's
+engine: reassuring, useless, and somehow said at exactly every red light.
+It is specific, human, and dry rather than a generic template.
 
 ## Run
 
@@ -15,8 +18,8 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes the entry text to `/output/entry.txt`, inside the
-competition gate of 1-120 UTF-8 characters.
+`main.py` writes the single excuse line to `/output/entry.txt`, inside
+the competition gate of 1-120 UTF-8 characters (the line is 108).
 
 ## About
 
