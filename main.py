@@ -1,11 +1,17 @@
 """The Funniest One-Line Excuse for Being Late entry.
 
-Writes the entry text to /output/entry.txt (gate: UTF-8 text, 1-120 characters).
+Writes one funny excuse line to /output/entry.txt.
+Gate: UTF-8 text, 1-120 characters, exactly one line.
+The joke: a stranger teaching his parrot to say "we're almost there"
+at every red light -- reassuring, useless, and very committed.
 """
 
 import os
 
-TEXT = "Sorry I'm late; I got stuck behind a man teaching his parrot to say “we're almost there” at every red light."
+TEXT = (
+    "Sorry I'm late; I got stuck behind a man teaching his parrot "
+    "to say \u201cwe're almost there\u201d at every red light."
+)
 
 
 def main() -> None:
